@@ -259,6 +259,7 @@ The mini process starts its master, volume server, filer and S3 gateway. The sta
 | Setting | Value |
 | --- | --- |
 | S3 endpoint on the Ubuntu host | `http://127.0.0.1:8333` (default) |
+| Filer UI on the Ubuntu host | `http://127.0.0.1:8888` (default), configurable with `SEAWEEDFS_FILER_PORT` in `.env` |
 | S3 endpoint within the Compose network | `http://seaweedfs:8333` |
 | Bucket | `lexora` |
 | Host port | `SEAWEEDFS_S3_PORT` from `.env` |
